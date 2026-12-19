@@ -1,0 +1,17 @@
+---
+title: Par où commencer la carte de son univers
+season: Carnet des Mondes
+episodeNumber: 2
+chapterLabel: "Carnet #2"
+publishDate: 2026-12-06T09:00:00.000+01:00
+excerpt: "Par où commencer la carte de son univers ? Les montagnes, puis un
+  fleuve : conseils et expériences personnelles pour dessiner son monde."
+acastEmbedUrl: https://embed.acast.com/64f27c81ecd9db0012351fb6/6b0f005ae95eb67022e87feb
+coverImage: /images/uploads/carnet_1600x1000.webp
+draft: false
+---
+Bienvenue dans le Carnet des Mondes, un rendez-vous autour de la création d'univers imaginaires ! Ici, je partage mes réflexions, mes inspirations et les différentes étapes de la création d'un nouvel univers. Je vous emmène dans les coulisses de mon processus, en toute simplicité !
+
+Dans cet épisode, je vous parle de la carte : par où commencer et comment la dessiner. Je partage également quelques conseils et expériences personnelles.
+
+Au programme : Avancées, Par où commencer, Des montagnes, Un fleuve.
