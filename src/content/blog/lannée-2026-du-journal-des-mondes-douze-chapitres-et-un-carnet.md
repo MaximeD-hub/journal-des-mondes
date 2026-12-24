@@ -31,3 +31,7 @@ Pour 2027, on reprend en douceur (ou pas) :
 - D'autres surprises que je garde encore dans ma manche...
 
 Alors merci encore, et à l'année prochaine, dans les pages du Journal des Mondes !
+
+Pour nous rejoindre : [toutes nos aventures](https://journaldesmondes.fr/episodes), [le Carnet des Mondes](https://journaldesmondes.fr/episodes/comment-cr%C3%A9er-son-univers-en-partant-de-z%C3%A9ro), [le Discord](https://discord.gg/MFZdkZfewN) et [notre Ko-fi](https://ko-fi.com/journaldesmondes).
+
+(Illustration : Thibaut, Dogpress JDR)
