@@ -7,7 +7,7 @@ publishDate: 2023-04-09
 excerpt: "Le débrief d'Au-delà des brumes avec nos trois joueurs : les choix
   faits, les chemins laissés de côté et les coulisses de l'histoire."
 acastEmbedUrl: https://embed.acast.com/64f27c81ecd9db0012351fb6/64f27c8a5b905c0011f158f6
-coverImage: /images/uploads/miniature_episodes/ADDB_1600x1000.webp
+coverImage: /images/uploads/brumes_1600x1000.webp
 draft: false
 ---
 Le débrief d’Au-delà des brumes avec nos trois joueurs : les choix faits, les chemins laissés de côté et les coulisses de l’histoire. Un grand merci à vous et à nos trois joueurs, qui ont subi avec bonne humeur ces quelques heures passées dans les pages du Journal des Mondes.
