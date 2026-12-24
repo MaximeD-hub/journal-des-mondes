@@ -7,7 +7,7 @@ publishDate: 2023-03-04
 excerpt: À la fin du XIXe siècle, une expédition part vers une île inconnue, où
   l'attendent des découvertes jamais vues.
 acastEmbedUrl: https://embed.acast.com/64f27c81ecd9db0012351fb6/64f27c8a5b905c0011f158fd
-coverImage: /images/uploads/miniature_episodes/ADDB_1600x1000.webp
+coverImage: /images/uploads/brumes_1600x1000.webp
 draft: false
 ---
 À la fin du XIXe siècle, une expédition part vers une île inconnue, où l’attendent des découvertes jamais vues. Voici Jonathan, Henry et Lane, les personnages de nos trois joueurs. Installez-vous confortablement, ajustez vos écouteurs, et plongez dans cette odyssée inspirée des écrits de Jules Verne.
