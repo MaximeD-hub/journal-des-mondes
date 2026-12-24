@@ -7,7 +7,7 @@ publishDate: 2023-03-05
 excerpt: Approchant la fin du XIXe siècle, une expédition est lancée par le
   petit-fils d'un aventurier célèbre.
 acastEmbedUrl: https://embed.acast.com/64f27c81ecd9db0012351fb6/64f27c8a5b905c0011f158fc
-coverImage: /images/uploads/miniature_episodes/ADDB_1600x1000.webp
+coverImage: /images/uploads/brumes_1600x1000.webp
 draft: false
 ---
 Approchant la fin du XIXe siècle, une expédition est lancée par le petit-fils d’un aventurier célèbre. Il part sur les traces de son grand-père, à la recherche d’un endroit mystérieux. Accompagné de son meilleur ami et d’un artificier de renom, ils naviguent les mers du Nord vers une destination inconnue…
