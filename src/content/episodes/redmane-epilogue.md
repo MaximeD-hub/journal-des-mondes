@@ -2,7 +2,7 @@
 title: "L'Héritage des Redmane : épilogue"
 season: L'héritage des Redmane
 episodeNumber: 5
-chapterLabel: Epilogue
+chapterLabel: Épilogue
 publishDate: 2024-11-03
 excerpt: "Le débrief de L'héritage des Redmane avec nos trois joueurs : les
   choix faits, les chemins laissés de côté et les coulisses de l'histoire."
