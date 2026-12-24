@@ -2,7 +2,7 @@
 title: "Bordelune : épilogue"
 season: Bordelune
 episodeNumber: 5
-chapterLabel: Epilogue
+chapterLabel: Épilogue
 publishDate: 2023-10-08
 excerpt: "Le débrief de Bordelune avec nos trois joueurs : les choix faits, les
   chemins laissés de côté et les coulisses de l'histoire."
