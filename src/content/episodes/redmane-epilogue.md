@@ -7,7 +7,7 @@ publishDate: 2024-11-03
 excerpt: "Le débrief de L'héritage des Redmane avec nos trois joueurs : les
   choix faits, les chemins laissés de côté et les coulisses de l'histoire."
 acastEmbedUrl: https://embed.acast.com/64f27c81ecd9db0012351fb6/672510c62e75ed434af1d87b
-coverImage: /images/uploads/miniature_episodes/LDR_1600x1000.webp
+coverImage: /images/uploads/redmane_1600x1000.webp
 draft: false
 ---
 Le débrief de L’héritage des Redmane avec nos trois joueurs : les choix faits, les chemins laissés de côté et les coulisses de l’histoire. Un grand merci à vous et à nos joueurs, qui ont subi avec bonne humeur ces quelques heures passées dans les pages du Journal des Mondes.
