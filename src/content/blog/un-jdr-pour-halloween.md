@@ -1,12 +1,14 @@
 ---
 title: Un JDR d'Halloween !
-excerpt: Nous sommes invités par le Mimic Festival, ce samedi 31 octobre, pour
-  faire du JDR en direct !
+excerpt: Le 31 octobre 2026, on a joué un actual play d'horreur en direct et en
+  public à Angoulême, pour la Fête des Ombres du Mimic Festival.
 tag: Event
 publishDate: 2026-10-28T15:12:00.000+01:00
 coverImage: /images/uploads/1080-jdm_décors_halloween.webp
 draft: false
 ---
+Mise à jour : c'était une expérience incroyable ! Merci au Mimic Festival et à toutes celles et ceux qui étaient là. J'en reparle dans [le bilan de l'année](https://journaldesmondes.fr/blog/lann%C3%A9e-2026-du-journal-des-mondes-douze-chapitres-et-un-carnet).
+
 Ce samedi 31 octobre nous serons à Angoulême (un peu loin de chez nous), pour faire du JDR devant vous, devant public, en collaboration avec de fabuleux créateurs !
 
 À l'occasion de leur évènement "la fête des ombres", l'organisation du Mimic Festival nous a invités à faire un actual play sur le thème de l'horreur. J'ai concocté une petite aventure dans l'univers de Léonia que je suis hyper content de pouvoir partager sur place !
