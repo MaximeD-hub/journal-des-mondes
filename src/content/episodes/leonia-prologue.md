@@ -8,7 +8,7 @@ excerpt: "Léonia, notre grande campagne de fantasy en actual play de JDR
   immersif : une vraie partie de jeu de rôle, transformée en série audio grâce
   au montage sonore."
 acastEmbedUrl: https://embed.acast.com/64f27c81ecd9db0012351fb6/68c9b0ed2c8045b9a279981f
-coverImage: /images/uploads/miniature_episodes/LEONIA_1600x1000.webp
+coverImage: /images/uploads/leonia_1600x1000.webp
 draft: false
 ---
 Léonia, notre grande campagne de fantasy en actual play de JDR immersif : une vraie partie de jeu de rôle, transformée en série audio grâce au montage sonore. Rencontrez les personnages de nos joueurs : El, la dernière Elfe, Noa, l’Humain des ombres, et Lundir, le jeune prince Nain !
