@@ -2,7 +2,7 @@
 title: "Warhammer : épilogue"
 season: Warhammer
 episodeNumber: 7
-chapterLabel: Epilogue
+chapterLabel: Épilogue
 publishDate: 2023-02-05
 excerpt: "Le débrief de Warhammer avec nos trois joueurs : les choix faits, les
   chemins laissés de côté et les coulisses de l'histoire."
