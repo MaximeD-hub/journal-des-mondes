@@ -10,10 +10,12 @@ acastEmbedUrl: https://embed.acast.com/64f27c81ecd9db0012351fb6/6b0f005ae95eb670
 coverImage: /images/uploads/carnet_1600x1000.webp
 draft: false
 ---
-Par où commencer la carte de son univers fantasy ? Dans ce Carnet des Mondes, je vous montre comment je m'y prends pour la mienne.
+Par où commencer la carte de son univers fantasy ? Dans ce Carnet des Mondes, je vous montre comment je m’y prends pour la mienne.
 
-Bienvenue dans le Carnet des Mondes, un rendez-vous autour de la création d'univers imaginaires ! Ici, je partage mes réflexions, mes inspirations et les différentes étapes de la création d'un nouvel univers. Je vous emmène dans les coulisses de mon processus, en toute simplicité !
+Bienvenue dans le Carnet des Mondes, un rendez-vous autour du worldbuilding, la création d’univers imaginaires !
+
+Ici, je partage mes réflexions, mes inspirations et les différentes étapes de la création d’un nouvel univers. Je vous emmène dans les coulisses de mon processus, en toute simplicité !
+
+Explorons ensemble les nombreuses facettes de la création d’un monde : ses cartes, ses personnages, ses créatures, ses histoires, ses lieux…
 
 Dans cet épisode, je vous parle de la carte : par où commencer et comment la dessiner. Je partage également quelques conseils et expériences personnelles.
-
-Au programme : Avancées, Par où commencer, Des montagnes, Un fleuve.
