@@ -7,7 +7,7 @@ publishDate: 2026-06-21
 excerpt: Les au revoir avec les Corneilles sont hâtifs, après avoir échangé avec
   ses membres importants, car nos héros doivent fuir le temple à toute vitesse.
 acastEmbedUrl: https://embed.acast.com/64f27c81ecd9db0012351fb6/69dbdaf2f736e119c37f0201
-coverImage: /images/uploads/miniature_episodes/LEONIA_1600x1000.webp
+coverImage: /images/uploads/leonia_1600x1000.webp
 draft: false
 ---
 Les au revoir avec les Corneilles sont hâtifs, après avoir échangé avec ses membres importants, car nos héros doivent fuir le temple à toute vitesse. Leur voyage reprend avec de nouvelles informations et peut-être même de nouveaux objectifs. Une chose est sûre, Lora accompagne leur quête.
