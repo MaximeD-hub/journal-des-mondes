@@ -7,7 +7,7 @@ publishDate: 2026-05-10
 excerpt: Un groupe de soldats d'élite traque nos héros et toute magie pour le
   compte de Léon.
 acastEmbedUrl: https://embed.acast.com/64f27c81ecd9db0012351fb6/69dbda20f736e119c37ec636
-coverImage: /images/uploads/miniature_episodes/LEONIA_1600x1000.webp
+coverImage: /images/uploads/leonia_1600x1000.webp
 draft: false
 ---
 Un groupe de soldats d’élite traque nos héros et toute magie pour le compte de Léon. Ils représentent un danger important pour le petit groupe, alors que Noa retrouve une vieille connaissance…
