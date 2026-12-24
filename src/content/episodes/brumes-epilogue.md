@@ -2,7 +2,7 @@
 title: Le brouillard se lève
 season: Au-delà des brumes
 episodeNumber: 8
-chapterLabel: Epilogue
+chapterLabel: Épilogue
 publishDate: 2023-04-09
 excerpt: "Le débrief d'Au-delà des brumes avec nos trois joueurs : les choix
   faits, les chemins laissés de côté et les coulisses de l'histoire."
