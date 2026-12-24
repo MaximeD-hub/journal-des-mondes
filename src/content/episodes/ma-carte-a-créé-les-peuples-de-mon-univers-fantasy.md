@@ -1,5 +1,5 @@
 ---
-title: Ma carte a créé les peuples de mon univers fantasy
+title: Ta carte fantasy en sait plus que toi
 season: Carnet des Mondes
 episodeNumber: 3
 chapterLabel: "Carnet #3"
