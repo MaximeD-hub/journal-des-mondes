@@ -7,7 +7,7 @@ publishDate: 2024-11-03
 excerpt: La route jusqu'au manoir fut périlleuse, maintenant, nos trois
   compagnons peuvent obtenir les réponses qu'ils ont tant voulu trouver.
 acastEmbedUrl: https://embed.acast.com/64f27c81ecd9db0012351fb6/67250539e4fa026005234e1c
-coverImage: /images/uploads/miniature_episodes/LDR_1600x1000.webp
+coverImage: /images/uploads/redmane_1600x1000.webp
 draft: false
 ---
 La route jusqu’au manoir fut périlleuse, maintenant, nos trois compagnons peuvent obtenir les réponses qu’ils ont tant voulu trouver. Et face à la folie qui les guette, il leur faudra prendre des décisions difficiles.
