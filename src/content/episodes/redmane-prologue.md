@@ -8,7 +8,7 @@ excerpt: "Écosse, années 1880 : une histoire d'horreur sur les origines sombre
   de la famille Redmane. Voici Izora, Lobo et Thomas, les personnages de nos
   trois joueurs."
 acastEmbedUrl: https://embed.acast.com/64f27c81ecd9db0012351fb6/66fd5ef1687515ec9431dc75
-coverImage: /images/uploads/miniature_episodes/LDR_1600x1000.webp
+coverImage: /images/uploads/redmane_1600x1000.webp
 draft: false
 ---
 Écosse, années 1880 : une histoire d’horreur sur les origines sombres de la famille Redmane. Voici Izora, Lobo et Thomas, les personnages de nos trois joueurs.
