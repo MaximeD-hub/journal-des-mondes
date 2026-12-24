@@ -6,7 +6,7 @@ chapterLabel: Résumé de l'arc 1
 publishDate: 2026-04-19
 excerpt: Résumé du premier Arc narratif de cette grande aventure.
 acastEmbedUrl: https://embed.acast.com/64f27c81ecd9db0012351fb6/69dbd81bf736e119c37e34f3
-coverImage: /images/uploads/miniature_episodes/LEONIA_1600x1000.webp
+coverImage: /images/uploads/leonia_1600x1000.webp
 draft: false
 ---
 La magie disparaît et l’âge des Humains commence par la guerre, les créatures magiques sont chassées, et le règne de Léon, le premier roi, n’est plus contestable, alors qu’il arrive au terme de sa colonisation du continent.
